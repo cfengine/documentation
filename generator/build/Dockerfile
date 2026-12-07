@@ -30,7 +30,7 @@ ARG LTS_VERSION
 RUN bash -x documentation/generator/build/main.sh "$BRANCH" "$PACKAGE_JOB" "$PACKAGE_UPLOAD_DIRECTORY" "$PACKAGE_BUILD" "$LTS_VERSION"
 
 # Hugo build
-FROM ghcr.io/gohugoio/hugo:v0.170.1@sha256:4cc9f383086c0fba180efcf7132cf2f025969c462fedf5fcd2bf921915416797 AS hugo
+FROM ghcr.io/gohugoio/hugo:v0.171.1@sha256:1c89f0304273b880e31c912a3bdadd2654d9cd2bbcb1de1b9c53381bb1c8034a AS hugo
 COPY --from=tools --chown=hugo:hugo /nt/documentation /nt/documentation
 WORKDIR /nt/documentation/hugo
 RUN npm ci && npm run build:all
