@@ -677,7 +677,7 @@ packages:
     "mypackage"
       policy => "present",
       package_module => pkg,
-      options => { "option=NAMESERVER=127.0.0.01",
+      options => { "option=NAMESERVER=127.0.0.1",
                    "option=FETCH_RETRY=5",
                    "repository=myrepo" };
 ```
