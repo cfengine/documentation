@@ -548,3 +548,7 @@ classes:
 
   "all_false" none => { classmatch("Not_defined_[0-9].*"), "Noneday", "Hr42" };
 ```
+
+**See also:** `none()`
+
+**History:** Introduced in CFEngine 3.30.0

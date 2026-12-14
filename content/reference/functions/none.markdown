@@ -26,4 +26,4 @@ Output:
 
 **History:** The [collecting function][Functions#collecting functions] behavior was added in 3.9.
 
-**See also:** [About collecting functions][Functions#collecting functions], [none attribute in classes promisetype](promise-types/classes#none), `filter()`, `every()`, and `some()`.
+**See also:** [About collecting functions][Functions#collecting functions], [`none` attribute of classes promises][classes#none], `filter()`, `every()`, and `some()`.
