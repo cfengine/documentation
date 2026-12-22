@@ -20,6 +20,7 @@ affected by `common` and `monitor` control bodies.
 **Notes:**
 
 - `cf-monitord` always considers the class `monitor` to be defined.
+- `-v`/`--verbose` and `-d`/`--debug` also keep the daemon in the foreground, like `-F`/`--no-fork`. Use `--log-level` to change the log level without this side effect.
 
 ## Command reference
 
