@@ -22,6 +22,7 @@ network.
 
 - This daemon reloads it's config when the SIGHUP signal is received.
 - `cf-execd` always considers the class `executor` to be defined.
+- `-v`/`--verbose` also keeps the daemon in the foreground, like `-F`/`--no-fork`, but `-d`/`--debug` does not. Use `--log-level` to change the log level without this side effect.
 
 **History:**
 

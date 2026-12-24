@@ -19,6 +19,7 @@ See [Reactor bundles][cf-reactor#Reactor bundles].
 - This daemon reloads its policy when the SIGHUP signal is received.
 - `SIGUSR1` sets the log level to debug.
 - `SIGUSR2` sets the log level to notice.
+- `-v`/`--verbose` and `-d`/`--debug` also keep the daemon in the foreground, like `-F`/`--no-fork`. Use `--log-level` to change the log level without this side effect.
 - On CFEngine Enterprise hubs, `cf-reactor` has extra responsibilities, see [Enterprise hub tasks][cf-reactor#Enterprise hub tasks].
 
 **History:**
