@@ -34,6 +34,7 @@ bundle common g
   - or
   - not
   - xor
+  - none
 
 If you omit all of them, the class is always defined (as if you said `expression
 => "any"`).
@@ -528,3 +529,26 @@ classes:
 
 "order_lunch" xor => { "Friday", "Hr11"}; # we get pizza every Friday
 ```
+
+### none
+
+**Description:** Check that none of the given classes are defined
+
+The class on the left-hand side is set if none of the class expressions listed
+on the right-hand side are true.
+
+**Type:** `clist`
+
+**Allowed input range:** `[a-zA-Z0-9_!@@$|.()\[\]{}:]+`
+
+**Example:**
+
+```cf3 {skip TODO}
+classes:
+
+  "all_false" none => { classmatch("Not_defined_[0-9].*"), "Noneday", "Hr42" };
+```
+
+**See also:** `none()`
+
+**History:** Introduced in CFEngine 3.30.0
