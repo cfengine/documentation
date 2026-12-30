@@ -1,5 +1,5 @@
 baseurl = "/"
-languageCode = "en"
+locale = "en"
 # %branch% placeholder replaces with actual branch while generation
 title = "CFEngine %branch% docs"
 theme = "docs"
